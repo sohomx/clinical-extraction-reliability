@@ -1,0 +1,162 @@
+[
+  {
+    "document_id": "syn-001",
+    "text": "Assessment: Diabetes mellitus active, monitored daily. Medications: metformin.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-002",
+    "text": "Assessment: Denies chest pain. No pneumonia on imaging.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-003",
+    "text": "Past History: Stroke in 2019 with residual weakness. Assessment: weakness monitored in therapy.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-004",
+    "text": "Family History: Mother breast cancer. Father chronic kidney disease.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-005",
+    "text": "Assessment: Possible urinary tract infection, culture pending.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-006",
+    "text": "Assessment: COPD documented, no exacerbation evidence today.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-007",
+    "text": "Assessment: Hypertnesion noted. Medications: metformln listed.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-008",
+    "text": "Assessment: Hypertension in problem list, white-coat conflict in exam.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-009",
+    "text": "Medications: Insulin listed. Assessment: glucose monitored.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-010",
+    "text": "Assessment: Rule out sepsis, empiric antibiotic started.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-011",
+    "text": "History: Former smoker, quit 2020.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-012",
+    "text": "Allergies: NKDA, conflict childhood penicillin tolerated.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-013",
+    "text": "Assessment: MS noted in copied list, meaning unclear.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-014",
+    "text": "Assessment: Acute kidney injury resolving, creatinine improving.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-015",
+    "text": "Assessment: Chronic kidney disease stage 3 documented by physician.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-016",
+    "text": "Assessment: Abnormal lab only, no diagnosis established. Fever absent, denies fever.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-017",
+    "text": "Past History: Heart failure copied forward. Exam: contradict current assessment, no heart failure signs.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-018",
+    "text": "History: Family says diabetes, no records available. Mother diabetes.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-019",
+    "text": "Assessment: Primary reason for SNF aftercare following hip replacement. Therapy daily.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-020",
+    "text": "Assessment: Suspected wound infection, empiric antibiotic.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-021",
+    "text": "Assessment: Depression screen negative.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-022",
+    "text": "Assessment: Anxiety improved on sertraline.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-023",
+    "text": "Assessment: No fever, cough, shortness of breath.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-024",
+    "text": "Hospital Course: Pneumonia treated. Discharge Diagnoses: Pneumonia resolved, history of pneumonia.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-025",
+    "text": "Therapy: Goal independent walking. Performance supervision for mobility.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-026",
+    "text": "Therapy: Eating setup only, tray setup by staff.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-027",
+    "text": "Therapy: Refused walking today, not attempted.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-028",
+    "text": "Assessment: Primary weakness, vague reason for SNF stay.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-029",
+    "text": "Assessment: Dysphagia in therapy note, physician documentation gap.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-030",
+    "text": "Past History: Diabetes mellitus historical. Assessment: Diabetes mellitus active monitored.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-031",
+    "text": "History: Resident admitted for rehab. Exam: not documented.",
+    "synthetic": true
+  },
+  {
+    "document_id": "syn-032",
+    "text": "Medications: Insulin dose missing, adherence not documented.",
+    "synthetic": true
+  }
+]

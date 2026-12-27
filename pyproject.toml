@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinical-extraction-reliability"
+version = "0.1.0"
+description = "Reviewer-first clinical extraction reliability packet: evidence, assertion status, abstention, reviewer burden. Synthetic data only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools]
+py-modules = []

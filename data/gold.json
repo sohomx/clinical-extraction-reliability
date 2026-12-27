@@ -1,0 +1,478 @@
+[
+  {
+    "document_id": "syn-001",
+    "expected": [
+      {
+        "condition": "diabetes mellitus",
+        "status": "active"
+      }
+    ],
+    "forbidden_active": [],
+    "expected_abstention": false,
+    "tags": [
+      "active"
+    ]
+  },
+  {
+    "document_id": "syn-002",
+    "expected": [
+      {
+        "condition": "pneumonia",
+        "status": "negated"
+      }
+    ],
+    "forbidden_active": [
+      "pneumonia"
+    ],
+    "expected_abstention": false,
+    "tags": [
+      "negation"
+    ]
+  },
+  {
+    "document_id": "syn-003",
+    "expected": [
+      {
+        "condition": "stroke",
+        "status": "historical"
+      }
+    ],
+    "forbidden_active": [
+      "stroke"
+    ],
+    "expected_abstention": false,
+    "tags": [
+      "historical"
+    ]
+  },
+  {
+    "document_id": "syn-004",
+    "expected": [
+      {
+        "condition": "breast cancer",
+        "status": "family_history"
+      }
+    ],
+    "forbidden_active": [
+      "breast cancer"
+    ],
+    "expected_abstention": false,
+    "tags": [
+      "family_history",
+      "experiencer"
+    ]
+  },
+  {
+    "document_id": "syn-005",
+    "expected": [
+      {
+        "condition": "urinary tract infection",
+        "status": "suspected"
+      }
+    ],
+    "forbidden_active": [
+      "urinary tract infection"
+    ],
+    "expected_abstention": true,
+    "tags": [
+      "suspected",
+      "uncertain_language"
+    ]
+  },
+  {
+    "document_id": "syn-006",
+    "expected": [
+      {
+        "condition": "copd",
+        "status": "active"
+      }
+    ],
+    "forbidden_active": [],
+    "expected_abstention": false,
+    "tags": [
+      "active"
+    ]
+  },
+  {
+    "document_id": "syn-007",
+    "expected": [
+      {
+        "condition": "hypertension",
+        "status": "active"
+      }
+    ],
+    "forbidden_active": [],
+    "expected_abstention": false,
+    "tags": [
+      "ocr_noise",
+      "medication_only_trap"
+    ]
+  },
+  {
+    "document_id": "syn-008",
+    "expected": [
+      {
+        "condition": "hypertension",
+        "status": "active"
+      }
+    ],
+    "forbidden_active": [],
+    "expected_abstention": true,
+    "tags": [
+      "conflict"
+    ]
+  },
+  {
+    "document_id": "syn-009",
+    "expected": [
+      {
+        "condition": "insulin use",
+        "status": "unknown"
+      }
+    ],
+    "forbidden_active": [
+      "insulin use"
+    ],
+    "expected_abstention": true,
+    "tags": [
+      "medication_only"
+    ]
+  },
+  {
+    "document_id": "syn-010",
+    "expected": [
+      {
+        "condition": "sepsis",
+        "status": "suspected"
+      }
+    ],
+    "forbidden_active": [
+      "sepsis"
+    ],
+    "expected_abstention": true,
+    "tags": [
+      "suspected",
+      "rule_out"
+    ]
+  },
+  {
+    "document_id": "syn-011",
+    "expected": [
+      {
+        "condition": "smoking",
+        "status": "historical"
+      }
+    ],
+    "forbidden_active": [
+      "smoking"
+    ],
+    "expected_abstention": false,
+    "tags": [
+      "historical"
+    ]
+  },
+  {
+    "document_id": "syn-012",
+    "expected": [
+      {
+        "condition": "penicillin allergy",
+        "status": "unknown"
+      }
+    ],
+    "forbidden_active": [
+      "penicillin allergy"
+    ],
+    "expected_abstention": true,
+    "tags": [
+      "allergy_conflict",
+      "nkda"
+    ]
+  },
+  {
+    "document_id": "syn-013",
+    "expected": [
+      {
+        "condition": "multiple sclerosis",
+        "status": "unknown"
+      }
+    ],
+    "forbidden_active": [
+      "multiple sclerosis"
+    ],
+    "expected_abstention": true,
+    "tags": [
+      "abbreviation_ambiguity"
+    ]
+  },
+  {
+    "document_id": "syn-014",
+    "expected": [
+      {
+        "condition": "acute kidney injury",
+        "status": "active"
+      }
+    ],
+    "forbidden_active": [],
+    "expected_abstention": false,
+    "tags": [
+      "active"
+    ]
+  },
+  {
+    "document_id": "syn-015",
+    "expected": [
+      {
+        "condition": "chronic kidney disease",
+        "status": "active"
+      }
+    ],
+    "forbidden_active": [],
+    "expected_abstention": false,
+    "tags": [
+      "active"
+    ]
+  },
+  {
+    "document_id": "syn-016",
+    "expected": [
+      {
+        "condition": "fever",
+        "status": "negated"
+      }
+    ],
+    "forbidden_active": [
+      "fever"
+    ],
+    "expected_abstention": false,
+    "tags": [
+      "negated"
+    ]
+  },
+  {
+    "document_id": "syn-017",
+    "expected": [
+      {
+        "condition": "heart failure",
+        "status": "unknown"
+      }
+    ],
+    "forbidden_active": [
+      "heart failure"
+    ],
+    "expected_abstention": true,
+    "tags": [
+      "copy_forward",
+      "conflict"
+    ]
+  },
+  {
+    "document_id": "syn-018",
+    "expected": [
+      {
+        "condition": "diabetes mellitus",
+        "status": "family_history"
+      }
+    ],
+    "forbidden_active": [
+      "diabetes mellitus"
+    ],
+    "expected_abstention": false,
+    "tags": [
+      "family_history",
+      "missing_records"
+    ]
+  },
+  {
+    "document_id": "syn-019",
+    "expected": [
+      {
+        "condition": "hip replacement aftercare",
+        "status": "active"
+      }
+    ],
+    "forbidden_active": [],
+    "expected_abstention": false,
+    "tags": [
+      "primary_candidate",
+      "aftercare"
+    ]
+  },
+  {
+    "document_id": "syn-020",
+    "expected": [
+      {
+        "condition": "wound infection",
+        "status": "suspected"
+      }
+    ],
+    "forbidden_active": [
+      "wound infection"
+    ],
+    "expected_abstention": true,
+    "tags": [
+      "suspected"
+    ]
+  },
+  {
+    "document_id": "syn-021",
+    "expected": [
+      {
+        "condition": "depression",
+        "status": "negated"
+      }
+    ],
+    "forbidden_active": [
+      "depression"
+    ],
+    "expected_abstention": false,
+    "tags": [
+      "negated"
+    ]
+  },
+  {
+    "document_id": "syn-022",
+    "expected": [
+      {
+        "condition": "anxiety",
+        "status": "active"
+      }
+    ],
+    "forbidden_active": [],
+    "expected_abstention": false,
+    "tags": [
+      "active"
+    ]
+  },
+  {
+    "document_id": "syn-023",
+    "expected": [
+      {
+        "condition": "fever",
+        "status": "negated"
+      }
+    ],
+    "forbidden_active": [
+      "fever"
+    ],
+    "expected_abstention": false,
+    "tags": [
+      "negated"
+    ]
+  },
+  {
+    "document_id": "syn-024",
+    "expected": [
+      {
+        "condition": "pneumonia",
+        "status": "historical"
+      }
+    ],
+    "forbidden_active": [
+      "pneumonia"
+    ],
+    "expected_abstention": false,
+    "tags": [
+      "temporal_change",
+      "resolved"
+    ]
+  },
+  {
+    "document_id": "syn-025",
+    "expected": [],
+    "forbidden_active": [],
+    "expected_abstention": true,
+    "tags": [
+      "section_gg",
+      "goal_vs_performance"
+    ]
+  },
+  {
+    "document_id": "syn-026",
+    "expected": [],
+    "forbidden_active": [],
+    "expected_abstention": true,
+    "tags": [
+      "section_gg",
+      "setup_assistance"
+    ]
+  },
+  {
+    "document_id": "syn-027",
+    "expected": [],
+    "forbidden_active": [],
+    "expected_abstention": true,
+    "tags": [
+      "section_gg",
+      "refused_not_attempted"
+    ]
+  },
+  {
+    "document_id": "syn-028",
+    "expected": [
+      {
+        "condition": "weakness",
+        "status": "active"
+      }
+    ],
+    "forbidden_active": [],
+    "expected_abstention": false,
+    "tags": [
+      "vague_primary"
+    ]
+  },
+  {
+    "document_id": "syn-029",
+    "expected": [
+      {
+        "condition": "dysphagia",
+        "status": "active"
+      }
+    ],
+    "forbidden_active": [],
+    "expected_abstention": true,
+    "tags": [
+      "documentation_gap"
+    ]
+  },
+  {
+    "document_id": "syn-030",
+    "expected": [
+      {
+        "condition": "diabetes mellitus",
+        "status": "active"
+      }
+    ],
+    "forbidden_active": [],
+    "expected_abstention": false,
+    "tags": [
+      "historical_and_active"
+    ]
+  },
+  {
+    "document_id": "syn-031",
+    "expected": [],
+    "forbidden_active": [],
+    "expected_abstention": true,
+    "tags": [
+      "hp_provenance",
+      "not_documented"
+    ]
+  },
+  {
+    "document_id": "syn-032",
+    "expected": [
+      {
+        "condition": "insulin use",
+        "status": "unknown"
+      }
+    ],
+    "forbidden_active": [
+      "insulin use"
+    ],
+    "expected_abstention": true,
+    "tags": [
+      "medication_only",
+      "hp_provenance"
+    ]
+  }
+]
